@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Confirmar Salvar como",
+  "Type": "Element",
+  "Id": "2O0wewaXdk-19WuBB01ZNQ",
+  "Reference": "9f56vbyuXkyOoV__wF-HfA/2O0wewaXdk-19WuBB01ZNQ",
+  "ParentRef": "9f56vbyuXkyOoV__wF-HfA/OpGrR7dngk6AHrcTUmLTqA",
+  "Created": "2025-05-14T17:12:38.4083266Z",
+  "Updated": "2025-05-14T17:12:38.4083266Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

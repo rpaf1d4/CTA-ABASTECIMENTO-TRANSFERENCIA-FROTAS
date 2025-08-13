@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="9eJwW8-0okWIBTZM5xzFfw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ctasmart.com.br/SvAdmRelatorio" CVScreenId="e60c609b-ff53-43c3-ac78-80f562b35516" DesignTimeRectangle="378, 454, 218, 64" FullSelectorArgument="&lt;webctrl id='Favoritos' tag='DIV' /&gt;" Guid="296efda6-dd66-478b-b825-f88d864339d2" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CTA - Controle Total de Abastecimentos' /&gt;" SearchSteps="Selector" Version="V6" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <imageRef attrName="InformativeScreenshot" originalValue="e2d568568ff52dc928fe632f2d0b9f51.png" xmlns="">02bZyswa_G02Y55Wynf6WPA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

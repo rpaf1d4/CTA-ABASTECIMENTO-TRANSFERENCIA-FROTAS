@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Relatórios(1)",
+  "Type": "Element",
+  "Id": "5mNrhD5QOku9kjFh3s29Gg",
+  "Reference": "9f56vbyuXkyOoV__wF-HfA/5mNrhD5QOku9kjFh3s29Gg",
+  "ParentRef": "9f56vbyuXkyOoV__wF-HfA/OpGrR7dngk6AHrcTUmLTqA",
+  "Created": "2025-07-01T20:08:56.7994085Z",
+  "Updated": "2025-07-01T20:08:56.7994085Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "Workflows": [
+    {
+      "Path": null,
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [],
+      "ArgumentsSectionElementsOrder": null,
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "userPath&Sequence_1",
+        "OneDrive&Sequence_1",
+        "Pasta&Sequence_1",
+        "userPass&Sequence_1",
+        "userLogin&Sequence_1",
+        "startCTA&Sequence_1",
+        "_startTime&Sequence_1",
+        "_emailAssunto&Sequence_1",
+        "_emailProject&Sequence_1",
+        "_emailTo&Sequence_1",
+        "localWorkSheet&Sequence_1",
+        "_tempoFormatado&Sequence_8",
+        "_endTime&Sequence_8",
+        "_tempoExecucao&Sequence_8"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "out_caminhoPasta",
+        "out_startCTA"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    },
+    {
+      "Path": "Main Process.xaml",
+      "SortBy": 0,
+      "VariablesSectionElementsOrder": [
+        "mainCTA&Sequence_4",
+        "inicioMêsAnterior&Flowchart_1",
+        "fimMêsAnterior&Flowchart_1",
+        "salvarAnterior&Flowchart_1",
+        "inicioMêsAtual&Flowchart_1",
+        "fimMêsAtual&Flowchart_1",
+        "salvarAtual&Flowchart_1"
+      ],
+      "ArgumentsSectionElementsOrder": [
+        "in_startCTA",
+        "in_caminhoPasta"
+      ],
+      "ConstantsSectionElementsOrder": [],
+      "AddedNamespaces": null
+    }
+  ]
+}

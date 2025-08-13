@@ -1,0 +1,14 @@
+﻿{
+  "Name": "14 Abr 2025 — 14 Mai 20…(1)",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "T2djwpVZn0O95-UdiKMyog",
+  "Reference": "9f56vbyuXkyOoV__wF-HfA/T2djwpVZn0O95-UdiKMyog",
+  "ParentRef": "9f56vbyuXkyOoV__wF-HfA/OpGrR7dngk6AHrcTUmLTqA",
+  "Created": "2025-05-14T16:55:42.6363338Z",
+  "Updated": "2025-05-14T16:55:42.6363338Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

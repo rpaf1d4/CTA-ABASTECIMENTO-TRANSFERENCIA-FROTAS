@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Abastecimentos(1)",
+  "Type": "Element",
+  "TaxonomyType": "Icon",
+  "Id": "I1osuhSmy0-3JaSqzY9rzQ",
+  "Reference": "9f56vbyuXkyOoV__wF-HfA/I1osuhSmy0-3JaSqzY9rzQ",
+  "ParentRef": "9f56vbyuXkyOoV__wF-HfA/OpGrR7dngk6AHrcTUmLTqA",
+  "Created": "2025-05-14T17:37:20.1325941Z",
+  "Updated": "2025-05-14T17:37:20.1325941Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

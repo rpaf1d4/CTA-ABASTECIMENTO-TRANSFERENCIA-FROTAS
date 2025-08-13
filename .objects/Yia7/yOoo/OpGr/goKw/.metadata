@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Favoritos 4",
+  "Type": "Element",
+  "Id": "goKwzGgyhEW30zb4W8o7tQ",
+  "Reference": "9f56vbyuXkyOoV__wF-HfA/goKwzGgyhEW30zb4W8o7tQ",
+  "ParentRef": "9f56vbyuXkyOoV__wF-HfA/OpGrR7dngk6AHrcTUmLTqA",
+  "Created": "2025-05-14T16:52:35.3644561Z",
+  "Updated": "2025-05-14T16:52:35.3644561Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

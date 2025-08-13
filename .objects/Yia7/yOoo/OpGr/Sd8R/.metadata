@@ -1,0 +1,14 @@
+﻿{
+  "Name": "aplicar",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "Sd8RrrNpHE--tAqs2WusRw",
+  "Reference": "9f56vbyuXkyOoV__wF-HfA/Sd8RrrNpHE--tAqs2WusRw",
+  "ParentRef": "9f56vbyuXkyOoV__wF-HfA/OpGrR7dngk6AHrcTUmLTqA",
+  "Created": "2025-05-14T17:01:53.5289893Z",
+  "Updated": "2025-05-14T17:01:53.5289893Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

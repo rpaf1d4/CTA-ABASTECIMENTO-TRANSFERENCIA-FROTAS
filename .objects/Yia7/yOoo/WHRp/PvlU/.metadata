@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Central de treinamentoA…",
+  "Type": "Element",
+  "Id": "PvlUf88rx0aC2OlsyNXgYQ",
+  "Reference": "9f56vbyuXkyOoV__wF-HfA/PvlUf88rx0aC2OlsyNXgYQ",
+  "ParentRef": "9f56vbyuXkyOoV__wF-HfA/WHRpVSjuiU6E28ECCHKoRQ",
+  "Created": "2025-05-14T16:44:32.3203477Z",
+  "Updated": "2025-05-14T16:44:32.3203477Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.2.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

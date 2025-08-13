@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="-w8OtIFfmkqNwexc0IP9iA" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="ctasmart.com.br/SvAdmRelatorio" CVScreenId="17513ff4-7b0a-4e8d-80e7-e2bf64403e5f" CvElementArea="842, 538, 31, 31" CvType="Icon" DesignTimeRectangle="850, 545, 16, 16" ElementType="Icon" FullSelectorArgument="&lt;webctrl parentid='Abastecimentosabastecimentos' tag='svg' /&gt;" Guid="7e443495-62c4-4515-8da2-bd41d4885c25" ImageBase64="iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAADQSURBVDhP7ZVBCsIwEEVzJm9UlN7AE4h6gSJVwRPYbqWK7gRduenCU4hSpMSUfjNNimYhGFMXgg8Cw295ZCj8Ms45wkTAD4EshzWXK9AZlZiuBMjFxkmBYayfOjCIIKUFmB+WOnKnLW/KPlnzFWe5PtNzY/yFwPaozjPvZoQh3KRAq6sOzTZZjSFcHB4v0myT1RjC/AZEOyDeq9kmq/n+R3HlB4TUZ01xyqSQyrEpvEAKqWn7shxd6c2B2Vqg+gVMlqIqR+ozW2hNLygrGeccd1wODSfcDVzZAAAAAElFTkSuQmCC" ScopeSelectorArgument="&lt;html app='chrome.exe' title='CTA - Controle Total de Abastecimentos' /&gt;" SearchSteps="Selector, CV" Version="V6" Visibility="Interactive" WaitForReadyArgument="Complete">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="17513ff4-7b0a-4e8d-80e7-e2bf64403e5f" DesignTimeRectangle="646, 324, 108, 20" ElementType="Text" FullSelectorArgument="&lt;webctrl tag='H2' /&gt;" Guid="53aed6e1-ecd6-49a9-b7cb-2227e37c6cb7" SearchSteps="Selector" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="525a0c4bf325373d02c17078e2368053.png" xmlns="">0vlPxsVD0-EqKzXEr5xRRqA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">Click</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
